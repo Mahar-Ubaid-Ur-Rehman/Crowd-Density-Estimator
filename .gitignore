@@ -216,3 +216,23 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+# Data & Models
+data/raw/
+data/processed/
+models/
+checkpoints/
+*.h5
+*.pth
+*.pkl
+
+# Outputs
+outputs/
+*.mp4
+*.avi
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Environment
+venv/
+.env
